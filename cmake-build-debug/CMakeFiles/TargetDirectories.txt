@@ -1,0 +1,3 @@
+/Users/jamiecantu/Documents/CLionProjects/AIproj2/cmake-build-debug/CMakeFiles/AIproj2.dir
+/Users/jamiecantu/Documents/CLionProjects/AIproj2/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/jamiecantu/Documents/CLionProjects/AIproj2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
